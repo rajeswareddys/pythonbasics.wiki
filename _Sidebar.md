@@ -1,1 +1,1 @@
-## **[Python][www.python.org]**
+## **Python**
